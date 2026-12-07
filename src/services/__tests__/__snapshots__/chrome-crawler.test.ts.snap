@@ -189,7 +189,7 @@ With just two clicks, Eye Dropper allows you to pick colors from any website wit
 ,
   "name": "Eye Dropper",
   "rating": 4.3,
-  "reviewCount": 3,
+  "reviewCount": 3000,
   "screenshots": [
     {
       "index": 0,
@@ -275,5 +275,96 @@ Upgrade your browsing experience—make every new tab a beautiful, functional wo
   "users": 0,
   "version": "0.0.5",
   "weeklyActiveUsers": 0,
+}
+`;
+
+exports[`Chrome Web Store Crawler should extract extension details from 2026-12-07-elfaihghhjjoknimpccccmkioofjjfkf.html 1`] = `
+{
+  "iconUrl": "https://lh3.googleusercontent.com/Yfc6OOYnyOHpnjQk_08AtDuhMvLVXLPHJ8ePlJJq0nHdvF0neV4zuSqeAtcPDnoXYhZEinIx6Cx8jWWYI8-Gl8XQ=s256",
+  "id": "elfaihghhjjoknimpccccmkioofjjfkf",
+  "lastUpdated": "November 27, 2026",
+  "longDescription": 
+"✦ What is StayFree?
+StayFree - Web Analytics & Screen Time Tracker is an analytics, self-control, productivity, and web addiction controller extension. Track your web usage with beautiful charts, set smart usage limits, and reduce distractions with powerful in-app blocking across major social media platforms. Get daily website usage statistics, identify factors leading to distractions (such as advertisements you have seen), and focus your time by restricting the usage of distracting websites, including customizable viewing experiences for your favorite platforms.
+✦ What makes StayFree special?
+✔ We are now multi-platform! StayFree is the highest rated screen time & self control app on the Play Store
+✔ Extremely fast and user-friendly interface
+✔ Most accurate usage statistics
+✔ Quick customer support
+✔ New! YouTube Plus: Customize your YouTube experience to save time and avoid distractions
+✔ In-App Blocking on 6 major social media platforms to reduce distractions without fully blocking them
+✔ 13 themes, 15 languages, and a custom New Tab experience
+StayFree - Web Analytics & Screen Time Tracker helps you:
+📵 Overcome web addiction
+🔋 Stay focused
+😌 Gain self-control
+📱 Reduce screen time
+🛡 Reduce distraction
+💯 Boost productivity
+🤳 Unplug more often
+📈 Increase your digital wellbeing
+🧠 Understand how you consume the web
+👪 Spend quality time with family or yourself
+💪 Reduce wasted time with digital detox
+✦ Extension's Features:
+★ Usage analytics: Beautiful line charts and bar charts showing your daily and historical web usage.
+★ Cross-platform sync: Share usage statistics and limits across Android, desktop, and browsers — all in one place.
+★ Flexible usage limits: Block websites permanently, on a schedule, or after a daily time limit. Set limits by category (Social, News, Entertainment, and more) or create your own.
+★ In-App Blocker — reduce distractions without fully blocking your favorite apps:
+  • YouTube: Hide Shorts, comments, recommended videos, home page, subscriptions, search bar, autoplay, cards, explore, and enable Black & White mode
+  • TikTok: Hide explore tab, live tab, comment section, search form, Black & White mode
+  • Instagram: Hide reels, stories, explore tab, comments, suggested posts, Black & White mode
+  • Facebook: Hide stories, reels, marketplace, Black & White mode
+  • X (Twitter): Hide explore, trending topics, notifications tab, lists, communities, Black & White mode
+  • Snapchat: Hide stories, spotlight, chat, Black & White mode
+★ Keyword blocking: Automatically block any website that displays specific keywords.
+★ Over-use reminder: Get notified when you spend too much time on a website and start your digital detox.
+★ Custom New Tab page: Replace your new tab with a focused, beautiful dashboard.
+★ Themes & languages: 13 themes and support for 15 languages.
+★ Pin & challenge protection: Prevent impulsive changes with pin codes or text challenges.
+★ Backup & restore: Keep your settings safe with easy backup and restore.
+★ Digital profile: Understand the kind of ads you're being shown and what websites are showing them.
+✦ YOU ARE IMPORTANT
+We'd really appreciate it if you could rate us 5 stars here on the Chrome Web Store. Your rating is crucial in establishing trust with our user base. If you have suggestions or want to see something improved, don't hesitate to reach out!
+✦ CONTACT US
+We love hearing from our users and getting their feedback! If you run into any issues with the app or have suggestions on what we can do to improve it, please send us an email: stayfreeapps@gmail.com
+
+StayFree is built by Sensor Tower."
+,
+  "name": "StayFree - Website Blocker, Web Usage Stats, Shorts Blocker",
+  "rating": 4.4,
+  "reviewCount": 2800,
+  "screenshots": [
+    {
+      "index": 0,
+      "indexUrl": "http://localhost:3000/api/rest/chrome-web-store/elfaihghhjjoknimpccccmkioofjjfkf/screenshots/0",
+      "rawUrl": "https://lh3.googleusercontent.com/OQOpTcZ3Q-9NoWh_mGZYsWKMuLdCkveyPQrGSBCtP9QoQGUyCbGhZeJVtnAO3gis5toaLQxObJIHthbtHS1WGUEy=s1280",
+    },
+    {
+      "index": 1,
+      "indexUrl": "http://localhost:3000/api/rest/chrome-web-store/elfaihghhjjoknimpccccmkioofjjfkf/screenshots/1",
+      "rawUrl": "https://lh3.googleusercontent.com/-yxKAHmpTchi3ApmgKBZc8ZTh7q7GFAyShMkakiHFP_AqQLh6qA-9KT_PkPJVzr_8y3PkiuMFHPvlIvcHd-KceYxsQ=s1280",
+    },
+    {
+      "index": 2,
+      "indexUrl": "http://localhost:3000/api/rest/chrome-web-store/elfaihghhjjoknimpccccmkioofjjfkf/screenshots/2",
+      "rawUrl": "https://lh3.googleusercontent.com/1fsoDAgNc8J5H4iFZUDFgNa_N2EtATQqzNmn2uYV12q1A7Xsp4CgbQ_zd_Z9gP2z8kvwIm7GLMgtWMNOPCyMTWE2Pw=s1280",
+    },
+    {
+      "index": 3,
+      "indexUrl": "http://localhost:3000/api/rest/chrome-web-store/elfaihghhjjoknimpccccmkioofjjfkf/screenshots/3",
+      "rawUrl": "https://lh3.googleusercontent.com/9EbfYMjq5c-XrR6Y9GlvNsrmquvW7ajSdsQJTMTHKErd_ZjELe7-z9zQHxZgb3hosOCItuAn7NsoXU8bLpBURHt_xA=s1280",
+    },
+    {
+      "index": 4,
+      "indexUrl": "http://localhost:3000/api/rest/chrome-web-store/elfaihghhjjoknimpccccmkioofjjfkf/screenshots/4",
+      "rawUrl": "https://lh3.googleusercontent.com/Oj_MYR12hX9YHiT7SPjc3JrRdsBMTZbghdN2_DWRQ8eMVc3NhNNl6OP4JYBppas4BZ2qX4Yc0Qt0Fu13njYiHwurvQ=s1280",
+    },
+  ],
+  "shortDescription": "Analytics to help you understand and control your website usage, leading to less distractions and enhanced productivity",
+  "storeUrl": "https://chromewebstore.google.com/detail/stayfree-website-blocker/elfaihghhjjoknimpccccmkioofjjfkf",
+  "users": 200000,
+  "version": "2.11.7",
+  "weeklyActiveUsers": 200000,
 }
 `;

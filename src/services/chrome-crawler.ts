@@ -76,6 +76,14 @@ async function crawlExtensionUnlimited(
   // Header
 
   const weeklyActiveUsersText = tryExtract("weeklyActiveUsers", validateInt, [
+    // Newer layout: <div><span>200K</span><span>users</span></div>
+    () => {
+      const label = [...document.querySelectorAll("main > * > section:first-child span")].find(
+        (span) => span.textContent.trim() === "users",
+      );
+      if (!label) throw Error("Users label not found");
+      return parseAbbreviatedNumber(label.previousElementSibling?.textContent);
+    },
     () => {
       // Find the header div whose text contains " users" (resilient to DOM reordering)
       const headerDivs = document.querySelectorAll(
@@ -104,6 +112,8 @@ async function crawlExtensionUnlimited(
   const weeklyActiveUsers = Number(weeklyActiveUsersText);
 
   const rating = tryExtract("rating", validateFloat, [
+    // The header row's position shifts when badges (e.g. "Featured") are present
+    () => document.querySelector("main > * > section:first-child span.Vq0ZA")?.textContent,
     () =>
       document.querySelector(
         "main > * > section:first-child > section > div > div:nth-child(2) > span > span > span",
@@ -112,6 +122,13 @@ async function crawlExtensionUnlimited(
   ]);
 
   const reviewCount = tryExtract("reviewCount", validateInt, [
+    // Newer layout: <a>2.8K ratings</a>
+    () => {
+      const link = [...document.querySelectorAll("main > * > section:first-child a")].find((a) =>
+        /^[\d.,]+[KM]? ratings?$/i.test(a.textContent.trim()),
+      );
+      return parseAbbreviatedNumber(link?.textContent.trim().replace(/ ratings?$/i, ""));
+    },
     () =>
       document
         .querySelector(
@@ -210,6 +227,17 @@ function tryExtract<T>(field: string, validate: (value: any) => T, extractors: (
   }
   if (errors.length > 0) logger.error("Crawl errors", { errors });
   throw new Error(`Could not extract "${field}" from HTML`, { cause: errors });
+}
+
+/** Parses counts like "2.8K", "1M", or "1,234". Returns undefined when unparsable. */
+function parseAbbreviatedNumber(text: string | undefined | null): number | undefined {
+  const match = text
+    ?.trim()
+    .replaceAll(",", "")
+    .match(/^([\d.]+)([KMB]?)\+?$/i);
+  if (!match) return undefined;
+  const multiplier = { "": 1, K: 1e3, M: 1e6, B: 1e9 }[match[2]!.toUpperCase()]!;
+  return Math.round(parseFloat(match[1]!) * multiplier);
 }
 
 function validateInt(value: any): number {
