@@ -1,5 +1,5 @@
 import type { Logger } from "@aklinker1/logger";
-import { deserializeError } from "@aklinker1/zero-serialize-error";
+import { deserializeError, serializeError } from "@aklinker1/zero-serialize-error";
 
 import type { Cache, CacheResult } from "../services/cache";
 
@@ -22,7 +22,7 @@ export function buildCacheWith(
       });
       return data;
     } catch (error) {
-      await save(key, { success: false, error }).catch(() => {
+      await save(key, { success: false, error: serializeError(error) }).catch(() => {
         logger.warn("Failed to save cache.with error result", { error });
       });
       throw error;
