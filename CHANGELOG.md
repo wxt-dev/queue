@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.5.2
+
+[compare changes](https://github.com/wxt-dev/queue/compare/v0.5.1...v0.5.2)
+
+### 🩹 Fixes
+
+- Serialize errors in cache properly ([`f339b53`](https://github.com/wxt-dev/queue/commit/f339b534d3372c8fc6a7c1f311c73b5dda34b67c))
+- Handle the CWS's new layout ([`a56f351`](https://github.com/wxt-dev/queue/commit/a56f351515bc2be1a86fa03cd362b8a758f2d7aa))
+
+### ❤️ Contributors
+
+- [@aklinker1](https://github.com/aklinker1)
+
 ## v0.5.1
 
 [compare changes](https://github.com/wxt-dev/queue/compare/v0.5.0...v0.5.1)
